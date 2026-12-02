@@ -1,0 +1,7 @@
+# Miffy's Market
+
+I first thought about making a grocery checkout game, but I didn’t have much fruit to scan. I had a lot of Miffy stuff around my room, so I kept the market idea and made it about stocking a Miffy shelf. I trained my Teachable Machine model with three classes called “Miffy,” “not miffy,” and “nothing.” For “Miffy,” I brought in different Miffy things I already owned, like plushies and figures. For “not miffy,” I held up pillows, other fluffy plushies, tissues, white paper, and etc. I wanted to see if the model could tell Miffy apart from other things that were white or fluffy. For “nothing,” I recorded myself sitting in front of a blank wall, white space, dark space, me in my sweater without holding anything.
+
+![My Miffy collection](./IMG_2927.jpeg)
+
+The sketch uses ml5.js to connect the webcam to the Teachable Machine model. The shelf and basket are made with basic p5.js shapes. Ellipses make up Miffy’s face and ears. A loop draws the nine shelf spaces. Based on the model’s guess, the sketch adds a Miffy face to the shelf or a small shape to the Misc. basket. Clicking Correct or Wrong records the guess and how it was marked in an array. After nine scans, the sketch shows how many guesses were marked correct.
