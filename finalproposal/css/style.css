@@ -1,0 +1,166 @@
+/*css*/
+*{
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    background-color: #d8d8d8;
+    font-family: "Comic Sans MS", sans-serif;
+    text-align: center;
+}
+
+h1 {
+    margin: 0 0 15px;
+    font-size: 32px;
+}
+
+p {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+/* game and food key next to each other */
+.game-layout {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    margin: 25px auto;
+    max-width: 1050px;
+}
+
+/* game canvas */
+#game {
+    width: 800px;
+    min-width: 0;
+}
+
+canvas {
+    display: block;
+    max-width: 100%;
+    height: auto !important;
+}
+
+/* food key on the right */
+.food-key {
+    width: 210px;
+    flex-shrink: 0;
+    background-color: white;
+    padding: 20px;
+    text-align: left;
+}
+
+.food-key h2 {
+    font-size: 22px;
+    margin: 0 0 25px;
+}
+/* each row contains food shape and point value */
+.food-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+/* starting size for all food shapes */
+.shape {
+    width: 30px;
+    height: 30px;
+    position: relative;
+    flex-shrink: 0;
+}
+
+/* apple */
+.apple {
+    background-color: rgb(230, 50, 60);
+    border-radius: 50%;
+}
+
+/* stem of apple */
+.stem {
+    width: 5px;
+    height: 9px;
+    background-color: rgb(50, 150, 60);
+    position: absolute;
+    top: -6px;
+    left: 15px;
+}
+
+/* pizzuh */
+.pizza {
+    height: 32px;
+    background-color: rgb(255, 210, 80);
+
+    /* uses 3 points to create triangle */
+    clip-path: polygon(0 0, 100% 0, 50% 100%);
+}
+
+/* both pepperonis have same size and color */
+.pepperoni1, .pepperoni2 {
+    width: 7px;
+    height: 7px;
+    background-color: rgb(230, 60, 60);
+    border-radius: 50%;
+    position: absolute;
+}
+
+/* diff positions of pepperoni */
+.pepperoni1 {
+    top: 7px;
+    left: 8px;
+}
+
+.pepperoni2 {
+    top: 14px;
+    left: 16px;
+}
+
+/* strawberry placeholder */
+.strawberry {
+    background-color: rgb(255, 60, 80);
+    border-radius: 50%;
+}
+
+/* orange placeholder */
+.orange {
+    background-color: rgb(255, 150, 30);
+    border-radius: 50%;
+}
+
+/* black diamond for bomb */
+.bomb {
+    background-color: rgb(30, 30, 30);
+
+    /* uses 4 points to create diamond */
+    clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+}
+
+/* line separating key and goal */
+hr {
+    border: none;
+    border-top: 1px solid #cccccc;
+    margin: 20px 0;
+}
+
+.food-key p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* food key goes below game on smaller screens */
+@media (max-width: 850px) {
+    .game-layout {
+        flex-direction: column;
+        align-items: center;
+    }
+    #game {
+        width: 100%;
+    }
+    .food-key {
+        width: 100%;
+        max-width: 800px;
+    }
+}

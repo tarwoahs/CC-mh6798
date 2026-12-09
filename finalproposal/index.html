@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>i love apples and pizza</title>
+    <link rel="stylesheet" href="css/style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/p5@2.3.1/lib/p5.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/ml5@1.2.1/dist/ml5.min.js"></script>
+</head>
+
+<body>
+
+    <h1>I Love Apples and Pizza</h1>
+    <p>Quick!!! Move your head and open your mouth to catch the food.</p>
+    <p>Press R to restart.</p>
+    <div class="game-layout">
+
+        <div id="game"></div>
+        <div class="food-key">
+
+            <h2>Food Key</h2>
+
+            <div class="food-item">
+                <div class="shape apple">
+                    <div class="stem"></div>
+                </div>
+                <span>Apple: +1</span>
+            </div>
+
+            <div class="food-item">
+                <div class="shape pizza">
+                    <div class="pepperoni1"></div>
+                    <div class="pepperoni2"></div>
+                </div>
+                <span>Pizza: +5</span>
+            </div>
+
+            <div class="food-item">
+                <div class="shape strawberry"></div>
+                <span>Strawberry: +2</span>
+            </div>
+
+            <div class="food-item">
+                <div class="shape orange"></div>
+                <span>Orange: +3</span>
+            </div>
+
+            <div class="food-item">
+                <div class="shape bomb"></div>
+                <span>Bomb: -1 life</span>
+            </div>
+
+            <hr>
+
+            <p>Avoid the bombs!</p>
+            <p>Goal: Eat 5 pizzas!</p>
+
+        </div>
+
+    </div>
+
+    <script src="sketch.js"></script>
+
+</body>
+</html>
